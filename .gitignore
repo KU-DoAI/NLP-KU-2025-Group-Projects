@@ -1,0 +1,116 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+wheels/
+*.egg-info
+.eggs/
+*.so
+*.egg
+
+# Virtual environments
+.venv
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Model files (keep vocab.json, ignore weights)
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.ckpt
+*.pb
+*.onnx
+*.tflite
+models/**/*.h5
+models/**/*.pth
+models/**/*.ckpt
+models/**/checkpoints/
+models/**/best_model.*
+models/**/final_model.*
+!models/**/vocab.json
+
+# Data files (keep structure, ignore actual data)
+data/raw/*.jsonl
+data/raw/*.json
+data/processed/
+data/cache/
+*.csv
+*.tsv
+*.parquet
+
+# Logs and outputs
+*.log
+logs/
+training_*.log
+*.out
+*.err
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+
+# FAISS indices
+*.index
+*.faiss
+indices/
+
+# Checkpoints and training outputs
+checkpoints/
+runs/
+wandb/
+tensorboard_logs/
+*.tfevents.*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Package manager files (keep lock files, ignore node_modules if any)
+node_modules/
+.pnpm-store/
+
+# Coverage reports
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
